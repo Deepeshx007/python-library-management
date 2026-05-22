@@ -1,0 +1,18 @@
+[
+    {
+        "type": "book",
+        "book_id": 1,
+        "title": "One Piece",
+        "author": "Oda",
+        "genere": "Adventure",
+        "is_available": false
+    },
+    {
+        "type": "book",
+        "book_id": 2,
+        "title": "Bleach",
+        "author": "Kubo",
+        "genere": "Action",
+        "is_available": true
+    }
+]

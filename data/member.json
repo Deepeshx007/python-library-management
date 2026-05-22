@@ -1,0 +1,10 @@
+[
+    {
+        "member_id": 7,
+        "name": "Luffy",
+        "email": "luffy@gmail.com",
+        "borrowed_books": [
+            1
+        ]
+    }
+]
